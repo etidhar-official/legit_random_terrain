@@ -1,0 +1,1 @@
+$execute in random_terrain:generative_plain run clone $(x) 60 $(z) $(tx) 70 $(tz) ~ ~ ~

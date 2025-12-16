@@ -1,0 +1,2 @@
+$data modify storage generation:info custom_palatte set value $(palatte)
+$execute $(req) run function random_terrain:post/activate_with_random_from_array {path:"storage generation:info custom_palatte",func:"random_terrain:post/apply_palattes/setblock"}

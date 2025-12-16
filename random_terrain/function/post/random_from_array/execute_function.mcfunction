@@ -1,0 +1,1 @@
+$function $(func) with $(path)[$(chosen_index)]

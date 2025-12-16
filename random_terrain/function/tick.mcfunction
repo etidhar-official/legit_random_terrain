@@ -1,0 +1,1 @@
+execute as @e[type=falling_block,nbt={BlockState:{Name:"minecraft:sand"}}] run data modify entity @s Motion[1] set value -3
